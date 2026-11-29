@@ -1,0 +1,2 @@
+# Third-party notices
+The integration registry references external projects; their source code and model weights are not intentionally bundled. Names identify upstream projects, not endorsement or affiliation. See integrations/CATALOG.md for preliminary license hints and repository references. Verify each exact revision, dependencies, model terms and distribution obligations before installing or redistributing. The HERMES OMEGA license does not relicense third-party projects.

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "check": "runtime tests",
+      "exit": 0,
+      "tests": 14
+    },
+    {
+      "check": "standalone tests",
+      "exit": 0,
+      "tests": 19
+    },
+    {
+      "check": "compile",
+      "exit": 0,
+      "tests": null
+    },
+    {
+      "check": "health",
+      "exit": 0,
+      "tests": null
+    },
+    {
+      "check": "memory help",
+      "exit": 0,
+      "tests": null
+    },
+    {
+      "check": "integration inventory",
+      "exit": 0,
+      "tests": null
+    },
+    {
+      "check": "linux startup",
+      "exit": 0,
+      "tests": null
+    },
+    {
+      "check": "dashboard JS syntax",
+      "exit": 0,
+      "tests": null
+    }
+  ],
+  "tests_passed": 33,
+  "live_inference_verified": false,
+  "windows_verified": false,
+  "production_ready": false,
+  "mock_roles_completed": 14,
+  "limitations": [
+    "No live external integrations",
+    "No browser rendering test",
+    "No independent security audit",
+    "No authenticated provider provenance"
+  ]
+}

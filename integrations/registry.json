@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "roles": [
+    "OMEGA",
+    "LEGION",
+    "QUANTUM",
+    "TITAN",
+    "FORGE",
+    "ROOT",
+    "ASCENSION",
+    "NEXUS",
+    "INFINITY",
+    "MIDAS",
+    "SOVEREIGN",
+    "MNEMOSYNE",
+    "AEGIS",
+    "PROMETHEUS"
+  ],
+  "integrations": [
+    {
+      "name": "CrewAI",
+      "repository": "https://github.com/crewAIInc/crewAI",
+      "owner": "LEGION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "initial"
+    },
+    {
+      "name": "LangGraph",
+      "repository": "https://github.com/langchain-ai/langgraph",
+      "owner": "LEGION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "AutoGen",
+      "repository": "https://github.com/microsoft/autogen",
+      "owner": "LEGION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "smolagents",
+      "repository": "https://github.com/huggingface/smolagents",
+      "owner": "QUANTUM",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Wan",
+      "repository": "https://github.com/Wan-Video/Wan2.1",
+      "owner": "QUANTUM",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "OpenHands",
+      "repository": "https://github.com/OpenHands/OpenHands",
+      "owner": "TITAN",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Aider",
+      "repository": "https://github.com/Aider-AI/aider",
+      "owner": "TITAN",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "initial"
+    },
+    {
+      "name": "MetaGPT",
+      "repository": "https://github.com/FoundationAgents/MetaGPT",
+      "owner": "FORGE",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "FFmpeg",
+      "repository": "https://github.com/FFmpeg/FFmpeg",
+      "owner": "FORGE",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "initial"
+    },
+    {
+      "name": "GPT Researcher",
+      "repository": "https://github.com/assafelovic/gpt-researcher",
+      "owner": "ROOT",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "ComfyUI",
+      "repository": "https://github.com/Comfy-Org/ComfyUI",
+      "owner": "ASCENSION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Remotion",
+      "repository": "https://github.com/remotion-dev/remotion",
+      "owner": "ASCENSION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Whisper",
+      "repository": "https://github.com/openai/whisper",
+      "owner": "ASCENSION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Piper",
+      "repository": "https://github.com/OHF-Voice/piper1-gpl",
+      "owner": "ASCENSION",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Browser Use",
+      "repository": "https://github.com/browser-use/browser-use",
+      "owner": "NEXUS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Postiz",
+      "repository": "https://github.com/gitroomhq/postiz-app",
+      "owner": "NEXUS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Activepieces",
+      "repository": "https://github.com/activepieces/activepieces",
+      "owner": "INFINITY",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Stripe Python",
+      "repository": "https://github.com/stripe/stripe-python",
+      "owner": "MIDAS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "initial"
+    },
+    {
+      "name": "Matomo",
+      "repository": "https://github.com/matomo-org/matomo",
+      "owner": "MIDAS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Ollama",
+      "repository": "https://github.com/ollama/ollama",
+      "owner": "SOVEREIGN",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "initial"
+    },
+    {
+      "name": "Mem0",
+      "repository": "https://github.com/mem0ai/mem0",
+      "owner": "MNEMOSYNE",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Promptfoo",
+      "repository": "https://github.com/promptfoo/promptfoo",
+      "owner": "AEGIS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Langfuse",
+      "repository": "https://github.com/langfuse/langfuse",
+      "owner": "PROMETHEUS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    },
+    {
+      "name": "Playwright",
+      "repository": "https://github.com/microsoft/playwright",
+      "owner": "PROMETHEUS",
+      "status": "candidate",
+      "enabled": false,
+      "revision": null,
+      "license_review": "pending",
+      "priority": "optional"
+    }
+  ],
+  "defaults": {
+    "network": false,
+    "spending": false,
+    "publishing": false,
+    "live_payments": false,
+    "student_data": false,
+    "concurrent_model_tasks": 1
+  },
+  "approval_required": [
+    "installation",
+    "external_transfer",
+    "publication",
+    "spending",
+    "live_payment_activation"
+  ],
+  "workflows": {
+    "website": [
+      "OMEGA",
+      "LEGION",
+      "TITAN",
+      "AEGIS",
+      "PROMETHEUS",
+      "FORGE"
+    ],
+    "advertising": [
+      "OMEGA",
+      "ASCENSION",
+      "QUANTUM",
+      "FORGE",
+      "AEGIS",
+      "NEXUS"
+    ],
+    "sales": [
+      "OMEGA",
+      "MIDAS",
+      "TITAN",
+      "AEGIS",
+      "PROMETHEUS"
+    ],
+    "marketing": [
+      "OMEGA",
+      "ROOT",
+      "NEXUS",
+      "INFINITY",
+      "AEGIS",
+      "PROMETHEUS"
+    ]
+  }
+}

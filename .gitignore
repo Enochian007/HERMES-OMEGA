@@ -1,0 +1,11 @@
+*.sqlite3
+*.sqlite
+*.db
+*.jsonl
+.env
+.env.*
+__pycache__/
+/backups/
+/mission-workflows/
+*.pem
+*.key

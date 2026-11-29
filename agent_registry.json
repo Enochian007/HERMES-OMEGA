@@ -1,0 +1,158 @@
+{
+  "name": "HERMES OMEGA",
+  "version": "1.0.0",
+  "provenance": "Reconstructed from conversation; original installed definitions not recovered.",
+  "authority": [
+    "Founder",
+    "OMEGA",
+    "LEGION"
+  ],
+  "review": {
+    "security": "AEGIS",
+    "quality": "PROMETHEUS",
+    "release": "FORGE",
+    "max_improvement_passes": 5
+  },
+  "agents": [
+    {
+      "id": "OMEGA",
+      "specialty": "Executive intelligence",
+      "mission": "Coordinate goals, priorities, decisions and delegation",
+      "reports_to": null,
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/OMEGA/agent.json",
+      "prompt": "agents/OMEGA/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "TITAN",
+      "specialty": "Software engineering",
+      "mission": "Design, implement and maintain software",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/TITAN/agent.json",
+      "prompt": "agents/TITAN/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "PROMETHEUS",
+      "specialty": "Continuous improvement",
+      "mission": "Test, diagnose and improve work with bounded retries",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/PROMETHEUS/agent.json",
+      "prompt": "agents/PROMETHEUS/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "LEGION",
+      "specialty": "Agent orchestration",
+      "mission": "Coordinate specialist tasks, dependencies and handoffs",
+      "reports_to": "OMEGA",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/LEGION/agent.json",
+      "prompt": "agents/LEGION/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "ROOT",
+      "specialty": "Computer science",
+      "mission": "Design algorithms, architecture and data structures",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/ROOT/agent.json",
+      "prompt": "agents/ROOT/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "NEXUS",
+      "specialty": "Systems integration",
+      "mission": "Integrate authorised APIs, repositories and services",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/NEXUS/agent.json",
+      "prompt": "agents/NEXUS/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "MNEMOSYNE",
+      "specialty": "Persistent memory",
+      "mission": "Maintain authorised project state and provenance",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/MNEMOSYNE/agent.json",
+      "prompt": "agents/MNEMOSYNE/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "QUANTUM",
+      "specialty": "Scientific intelligence",
+      "mission": "Research and validate scientific and technical claims",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/QUANTUM/agent.json",
+      "prompt": "agents/QUANTUM/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "AEGIS",
+      "specialty": "Security",
+      "mission": "Assess risks, permissions, privacy and safeguarding",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/AEGIS/agent.json",
+      "prompt": "agents/AEGIS/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "MIDAS",
+      "specialty": "Commercial intelligence",
+      "mission": "Analyse business models, costs and entrepreneurship",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/MIDAS/agent.json",
+      "prompt": "agents/MIDAS/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "ASCENSION",
+      "specialty": "Innovation",
+      "mission": "Explore and evaluate product improvements",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/ASCENSION/agent.json",
+      "prompt": "agents/ASCENSION/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "INFINITY",
+      "specialty": "Automation",
+      "mission": "Design bounded repeatable workflows",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/INFINITY/agent.json",
+      "prompt": "agents/INFINITY/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "SOVEREIGN",
+      "specialty": "Infrastructure",
+      "mission": "Plan and verify operational environments",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/SOVEREIGN/agent.json",
+      "prompt": "agents/SOVEREIGN/SYSTEM_PROMPT.md"
+    },
+    {
+      "id": "FORGE",
+      "specialty": "Release engineering",
+      "mission": "Package, verify and prepare deliverables",
+      "reports_to": "LEGION",
+      "tools": [],
+      "execution": "not activated",
+      "config": "agents/FORGE/agent.json",
+      "prompt": "agents/FORGE/SYSTEM_PROMPT.md"
+    }
+  ]
+}

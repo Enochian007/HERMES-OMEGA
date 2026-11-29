@@ -1,0 +1,6 @@
+# Public release review
+Status: HOLD pending maintainer approval.
+Automated scan of 81 source payload files found no matches for common private-key markers, Stripe tokens, OpenAI/GitHub token patterns or email addresses; no obvious sensitive file paths. This is a limited pattern scan, not proof that no secrets exist. Git history was not available.
+Original specialist definitions were reconstructed from conversation; original upstream source was not recovered. Verify rights to all included material and the HERMES OMEGA name before public release. No trademark clearance performed. MIT approved by founder identifying Enochian007 as copyright holder.
+Known risks: local approval flags are not authentication; direct CLI can bypass wrapper approvals; no OS sandbox, hard global cost cap, authenticated inference provenance, automatic crash recovery or enforced security-review clearance. Dashboard HTTP Basic auth is loopback-only, without TLS. Memory and backups are plaintext. Provider socket timeout is not a total deadline. External integrations disabled in registry, not a system-wide network control. No live provider or Windows acceptance testing.
+Before publication: review every file and any Git history; configure private security reporting; run full test suite; review external references and current licenses; explicitly authorize remote publication.
