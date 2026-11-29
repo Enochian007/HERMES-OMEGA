@@ -1,3 +1,4 @@
+from contextlib import closing
 import unittest,tempfile,sqlite3,threading,urllib.request,urllib.error,base64,importlib.util,json
 from pathlib import Path
 spec=importlib.util.spec_from_file_location("dashboard_server",Path(__file__).parent/"dashboard/server.py")
@@ -6,7 +7,7 @@ class Tests(unittest.TestCase):
     def test_http(self):
         with tempfile.TemporaryDirectory() as t:
             db=Path(t)/"test.sqlite3"
-            with sqlite3.connect(db) as c:
+            with closing(sqlite3.connect(db)) as c, c:
                 c.execute("CREATE TABLE task(id,role,state,attempts,objective,result)")
                 c.execute("INSERT INTO task VALUES(1,'OMEGA','pending',0,'PRIVATE OBJECTIVE','PRIVATE RESULT')")
             s=m.ThreadingHTTPServer(("127.0.0.1",0),m.handler(db,0,"test"))

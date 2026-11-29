@@ -1,3 +1,4 @@
+from contextlib import closing
 import unittest,tempfile,sqlite3
 from pathlib import Path
 from dashboard.metrics import metrics
@@ -9,7 +10,7 @@ class Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)
             for name,table,state in [("queue","task","done"),("scheduler.sqlite3","jobs","ready"),("improvement.sqlite3","proposals","pending"),("integration-review.sqlite3","reviews","reviewed")]:
-                with sqlite3.connect(p/name) as c:
+                with closing(sqlite3.connect(p/name)) as c, c:
                     c.execute(f"CREATE TABLE {table}(state,private)")
                     c.execute(f"INSERT INTO {table} VALUES(?,?)",(state,"SECRET"))
             b=p/"backups"/"one";b.mkdir(parents=True);(b/"manifest.json").write_text("{}")
